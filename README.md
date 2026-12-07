@@ -1,21 +1,19 @@
-# OBSIDIAN NEXUS
+# NEXORA GRID
 
-**Beyond What You See.** An immersive digital intelligence experience by VORNEX.
+**Infrastructure, in focus.** An infrastructure observability and operations product experience by VORNEX.
+
+## Product direction
+
+Nexora Grid explores a unified operational workspace for platform engineering, SRE, and DevOps teams. The product concept focuses on service health, dependency awareness, event context, and faster incident investigation.
 
 ## Experience
 
-A cinematic, emerald-on-obsidian interface exploring digital intelligence through a stylized global visualization, an interactive signal observatory, and editorial storytelling.
-
-## Features
-
-- Responsive dark emerald visual system
-- Animated SVG globe with orbit and scan effects
-- Interactive signal feed with category filters and search
-- Expandable observation details
-- Animated metrics and capability cards
-- Keyboard quick navigation (Ctrl/Cmd + K)
-- Mobile navigation and reduced-motion support
-- Search-engine and social metadata
+- NVIDIA-inspired dark graphite and high-visibility emerald art direction
+- Large-format editorial typography and long-form product storytelling
+- Custom SVG service topology visualization
+- Interactive operations dashboard with service filters, detail expansion, view switching, and event stream
+- Throughput visualization and responsive layouts
+- Architecture, capabilities, solutions, and FAQ sections
 
 ## Stack
 
@@ -23,7 +21,7 @@ A cinematic, emerald-on-obsidian interface exploring digital intelligence throug
 - Vite 8
 - Framer Motion
 - Lucide React
-- Custom CSS and SVG visuals
+- Custom CSS and SVG
 
 ## Local development
 
@@ -39,16 +37,16 @@ npm run lint
 npm run build
 ~~~
 
-## Netlify deployment
+## Netlify
 
 - Build command: npm run build
 - Publish directory: dist
-- Node version: 22 (configured in netlify.toml and .nvmrc)
+- Node version: 22
 
-## Data transparency
+## Important product disclosure
 
-The observatory uses illustrative sample records only. No live intelligence feed, external data API, authentication, or backend is connected. The interface labels this clearly.
+This repository contains a front-end product concept and interactive demonstration. Dashboard metrics, services, events, and topology are illustrative sample data. No live telemetry, customer environment, cloud account, or production integrations are connected. A production deployment would require secure ingestion APIs, identity and access management, data retention policies, and validated integrations.
 
 ## Credits
 
-Designed and built by **VORNEX**.
+Product concept, design, and engineering: **VORNEX**.
