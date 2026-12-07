@@ -2,32 +2,53 @@
 
 **Beyond What You See.** An immersive digital intelligence experience by VORNEX.
 
+## Experience
+
+A cinematic, emerald-on-obsidian interface exploring digital intelligence through a stylized global visualization, an interactive signal observatory, and editorial storytelling.
+
+## Features
+
+- Responsive dark emerald visual system
+- Animated SVG globe with orbit and scan effects
+- Interactive signal feed with category filters and search
+- Expandable observation details
+- Animated metrics and capability cards
+- Keyboard quick navigation (Ctrl/Cmd + K)
+- Mobile navigation and reduced-motion support
+- Search-engine and social metadata
+
 ## Stack
-- React + TypeScript + Vite
+
+- React 19 + TypeScript
+- Vite 8
 - Framer Motion
 - Lucide React
-- Custom SVG/CSS visual system
+- Custom CSS and SVG visuals
 
 ## Local development
 
-```bash
+~~~bash
 npm install
 npm run dev
-```
+~~~
 
-## Production build
+## Quality checks
 
-```bash
+~~~bash
+npm run lint
 npm run build
-npm run preview
-```
+~~~
 
-## Deployment
+## Netlify deployment
 
-Designed for static hosting (Netlify / Cloudflare Pages). Build command: `npm run build`. Publish directory: `dist`.
+- Build command: npm run build
+- Publish directory: dist
+- Node version: 22 (configured in netlify.toml and .nvmrc)
 
-## Data notice
-The signal observatory currently uses illustrative sample records. No live intelligence feed or backend is connected.
+## Data transparency
+
+The observatory uses illustrative sample records only. No live intelligence feed, external data API, authentication, or backend is connected. The interface labels this clearly.
 
 ## Credits
-Designed and built by VORNEX.
+
+Designed and built by **VORNEX**.
